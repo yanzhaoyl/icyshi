@@ -381,6 +381,28 @@
     "fetchedAt": "2026-11-23T10:25:13.987Z"
   },
   {
+    "slug": "news-google-com-rss-articles-cbmivkfvx3lxte5qcu14cfhhuvnlredvruxcvwj5v3leqv82s0m",
+    "title": "9块9一颗的柿子，啥味道？ - 腾讯新闻",
+    "date": "2026-11-23",
+    "category": "news",
+    "tag": "自动采集",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QcU14cFhhUVNlREdVRUxCVWJ5V3lEQV82S0MyMU5oM016SGFXdVpDSFRWcU4yS0o2S3dMMlB1VHVlQ3FYWkhFc3RhbDBPbVFnTGR5cF9n?oc=5\" target=\"_blank\">9块9一颗的柿子，啥味",
+    "source": "腾讯新闻",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QcU14cFhhUVNlREdVRUxCVWJ5V3lEQV82S0MyMU5oM016SGFXdVpDSFRWcU4yS0o2S3dMMlB1VHVlQ3FYWkhFc3RhbDBPbVFnTGR5cF9n?oc=5",
+    "sources": [
+      {
+        "name": "腾讯新闻",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QcU14cFhhUVNlREdVRUxCVWJ5V3lEQV82S0MyMU5oM016SGFXdVpDSFRWcU4yS0o2S3dMMlB1VHVlQ3FYWkhFc3RhbDBPbVFnTGR5cF9n?oc=5"
+      }
+    ],
+    "verified": false,
+    "verifiedBy": [],
+    "fetchChannels": [
+      "Google News"
+    ],
+    "fetchedAt": "2026-12-13T15:39:57.454Z"
+  },
+  {
     "slug": "mp-weixin-qq-com-s-src-11-amp-timestamp-1795339634-amp-ver-7104-amp-signature-ui",
     "title": "探寻保定满城特产|柿界新宠保定冰柿:打破时令限制、四季可享的伴手礼",
     "date": "2026-11-22",
