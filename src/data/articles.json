@@ -117,6 +117,28 @@
     "fetchedAt": "2026-08-01T00:53+08:00"
   },
   {
+    "slug": "baijiahao-baidu-com-s-id-1885552268449106843-wfr-spider-for-pc",
+    "title": "保定原创文旅歌曲《保定驴火加冰柿》正式发布",
+    "date": "2026-12-26",
+    "category": "news",
+    "tag": "自动采集",
+    "summary": "保定原创文旅歌曲《保定驴火加冰柿》正式发布",
+    "source": "baijiahao.baidu.com",
+    "sourceUrl": "https://baijiahao.baidu.com/s?id=1885552268449106843&wfr=spider&for=pc",
+    "sources": [
+      {
+        "name": "baijiahao.baidu.com",
+        "url": "https://baijiahao.baidu.com/s?id=1885552268449106843&wfr=spider&for=pc"
+      }
+    ],
+    "verified": false,
+    "verifiedBy": [],
+    "fetchChannels": [
+      "Baidu News"
+    ],
+    "fetchedAt": "2026-12-26T08:16:31.120Z"
+  },
+  {
     "slug": "news-google-com-rss-articles-cbmibefvx3lxte5oszc5turnt3pcuy1oqnfkcvr4rwr6cfeyu2d",
     "title": "原创歌曲《保定驴火加冰柿》发布 融入保定美食与文化 - 微博",
     "date": "2026-12-24",
