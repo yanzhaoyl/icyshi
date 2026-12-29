@@ -117,6 +117,28 @@
     "fetchedAt": "2026-08-01T00:53+08:00"
   },
   {
+    "slug": "baijiahao-baidu-com-s-id-1885877112750253150-wfr-spider-for-pc",
+    "title": "保定体育冠军公益行首站走进易县",
+    "date": "2026-12-29",
+    "category": "news",
+    "tag": "自动采集",
+    "summary": "保定体育冠军公益行首站走进易县",
+    "source": "baijiahao.baidu.com",
+    "sourceUrl": "https://baijiahao.baidu.com/s?id=1885877112750253150&wfr=spider&for=pc",
+    "sources": [
+      {
+        "name": "baijiahao.baidu.com",
+        "url": "https://baijiahao.baidu.com/s?id=1885877112750253150&wfr=spider&for=pc"
+      }
+    ],
+    "verified": false,
+    "verifiedBy": [],
+    "fetchChannels": [
+      "Baidu News"
+    ],
+    "fetchedAt": "2026-12-29T09:12:17.340Z"
+  },
+  {
     "slug": "news-google-com-rss-articles-cbmiakfvx3lxte9ymfhan2vilufqehrryzfts213uw9iqup0znu",
     "title": "65名体育冠军走进河北易县 赋能县域高质量发展 - 中国新闻网",
     "date": "2026-12-28",
@@ -181,6 +203,50 @@
       "360 News"
     ],
     "fetchedAt": "2026-12-28T09:27:15.729Z"
+  },
+  {
+    "slug": "news-google-com-rss-articles-cbmickfvx3lxtfbice9qsvltb19ibxboshpktmk0szvtzus4v28",
+    "title": "以冠军力量聚动能绘易县农文体旅融合新图景 - 央广网",
+    "date": "2026-12-28",
+    "category": "news",
+    "tag": "自动采集",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBicE9QSVltb19IbXBOSHpKTmk0SzVtZUs4V282VTBQWk1NVVdEX0k1Ym5kY1F5YW9pdUVYV25iZ0h4VG9aZmQ0NDg5ODd0MEk5WnI3UGJlOGd1U2RMNDhYZzhhcDRGVFZRdnBwN0lNRV",
+    "source": "央广网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBicE9QSVltb19IbXBOSHpKTmk0SzVtZUs4V282VTBQWk1NVVdEX0k1Ym5kY1F5YW9pdUVYV25iZ0h4VG9aZmQ0NDg5ODd0MEk5WnI3UGJlOGd1U2RMNDhYZzhhcDRGVFZRdnBwN0lNRVBUQQ?oc=5",
+    "sources": [
+      {
+        "name": "央广网",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBicE9QSVltb19IbXBOSHpKTmk0SzVtZUs4V282VTBQWk1NVVdEX0k1Ym5kY1F5YW9pdUVYV25iZ0h4VG9aZmQ0NDg5ODd0MEk5WnI3UGJlOGd1U2RMNDhYZzhhcDRGVFZRdnBwN0lNRVBUQQ?oc=5"
+      }
+    ],
+    "verified": false,
+    "verifiedBy": [],
+    "fetchChannels": [
+      "Google News"
+    ],
+    "fetchedAt": "2026-12-29T09:12:17.339Z"
+  },
+  {
+    "slug": "www-heb-chinanews-com-cn-sxjj-20261228462025-shtml",
+    "title": "65名体育冠军走进河北易县 赋能县域高质量发展",
+    "date": "2026-12-28",
+    "category": "news",
+    "tag": "权威来源",
+    "summary": "65名体育冠军走进河北易县 赋能县域高质量发展",
+    "source": "heb.chinanews.com.cn",
+    "sourceUrl": "https://www.heb.chinanews.com.cn/sxjj/20261228462025.shtml",
+    "sources": [
+      {
+        "name": "heb.chinanews.com.cn",
+        "url": "https://www.heb.chinanews.com.cn/sxjj/20261228462025.shtml"
+      }
+    ],
+    "verified": false,
+    "verifiedBy": [],
+    "fetchChannels": [
+      "Baidu News"
+    ],
+    "fetchedAt": "2026-12-29T09:12:17.339Z"
   },
   {
     "slug": "baijiahao-baidu-com-s-id-1885552268449106843-wfr-spider-for-pc",
